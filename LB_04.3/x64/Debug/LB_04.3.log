@@ -1,4 +1,2 @@
 ﻿  Lab_04.3.cpp
-C:\Project\LB_04.3\LB_04.3\Lab_04.3.cpp(36,13): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
-C:\Project\LB_04.3\LB_04.3\Lab_04.3.cpp(36,41): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
   LB_04.3.vcxproj -> C:\Project\LB_04.3\x64\Debug\LB_04.3.exe
